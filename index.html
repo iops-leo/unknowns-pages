@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Unknowns - 개인정보처리방침</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+            background: #0A0A12;
+            color: #E0E0E0;
+            line-height: 1.7;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+        h1 {
+            color: #FFFFFF;
+            font-size: 28px;
+            margin-bottom: 8px;
+        }
+        .subtitle {
+            color: #9D4EDD;
+            font-size: 14px;
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #FFFFFF;
+            font-size: 20px;
+            margin-top: 36px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 1px solid rgba(157, 78, 221, 0.3);
+        }
+        h3 {
+            color: #C0C0C0;
+            font-size: 16px;
+            margin-top: 20px;
+            margin-bottom: 8px;
+        }
+        p { margin-bottom: 12px; }
+        ul {
+            margin-left: 20px;
+            margin-bottom: 12px;
+        }
+        li { margin-bottom: 6px; }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 16px 0;
+        }
+        th, td {
+            border: 1px solid rgba(255,255,255,0.1);
+            padding: 10px 14px;
+            text-align: left;
+            font-size: 14px;
+        }
+        th {
+            background: rgba(157, 78, 221, 0.15);
+            color: #FFFFFF;
+            font-weight: 600;
+        }
+        .updated {
+            color: #888;
+            font-size: 13px;
+            margin-top: 40px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255,255,255,0.1);
+        }
+        a { color: #9D4EDD; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>개인정보처리방침</h1>
+        <p class="subtitle">Unknowns (미관측)</p>
+
+        <h2>1. 개인정보의 수집 및 이용 목적</h2>
+        <p>Unknowns(이하 "앱")은 아래 목적을 위해 최소한의 개인정보를 수집합니다.</p>
+        <table>
+            <tr>
+                <th>수집 항목</th>
+                <th>이용 목적</th>
+                <th>보유 기간</th>
+            </tr>
+            <tr>
+                <td>Google 계정 정보 (이메일, 표시 이름)</td>
+                <td>클라우드 백업/복원, 사용자 식별</td>
+                <td>회원 탈퇴 또는 계정 삭제 시까지</td>
+            </tr>
+            <tr>
+                <td>위치 정보 (GPS)</td>
+                <td>야생 탐색 기능 (지도 기반 몬스터 탐색)</td>
+                <td>수집 즉시 사용 후 미저장</td>
+            </tr>
+            <tr>
+                <td>광고 식별자 (ADID)</td>
+                <td>맞춤형 광고 제공 (Google AdMob)</td>
+                <td>Google 광고 정책에 따름</td>
+            </tr>
+            <tr>
+                <td>게임 플레이 데이터</td>
+                <td>게임 진행 상태 저장, 클라우드 백업</td>
+                <td>회원 탈퇴 또는 계정 삭제 시까지</td>
+            </tr>
+        </table>
+
+        <h2>2. 개인정보의 제3자 제공</h2>
+        <p>앱은 수집한 개인정보를 원칙적으로 제3자에게 제공하지 않습니다. 다만, 아래의 경우 예외로 합니다.</p>
+        <ul>
+            <li><strong>Google AdMob</strong>: 광고 제공을 위해 광고 식별자가 Google에 전달됩니다. (<a href="https://policies.google.com/privacy" target="_blank">Google 개인정보처리방침</a>)</li>
+            <li><strong>Supabase</strong>: 클라우드 백업 데이터 저장을 위해 게임 데이터가 Supabase 서버에 저장됩니다.</li>
+            <li>법률에 의해 요구되는 경우</li>
+        </ul>
+
+        <h2>3. 위치 정보의 수집 및 이용</h2>
+        <p>앱의 "야생 탐색" 기능은 사용자의 현재 위치를 기반으로 지도 위에 가상의 야생 몬스터를 표시합니다.</p>
+        <ul>
+            <li>위치 정보는 실시간으로만 사용되며, 서버에 저장되지 않습니다.</li>
+            <li>위치 권한은 앱 내에서 별도로 요청하며, 사용자가 거부할 수 있습니다.</li>
+            <li>야생 탐색 기능을 사용하지 않을 경우 위치 정보는 수집되지 않습니다.</li>
+        </ul>
+
+        <h2>4. 개인정보의 보관 및 파기</h2>
+        <ul>
+            <li>로컬 게임 데이터: 기기 내 저장 (앱 삭제 시 자동 파기)</li>
+            <li>클라우드 백업 데이터: Google 로그인 연동 시 Supabase 서버에 저장되며, 계정 삭제 요청 시 파기</li>
+            <li>광고 관련 데이터: Google AdMob 정책에 따라 관리</li>
+        </ul>
+
+        <h2>5. 이용자의 권리</h2>
+        <p>이용자는 언제든지 아래 권리를 행사할 수 있습니다.</p>
+        <ul>
+            <li>Google 계정 연동 해제 (앱 내 설정 > 로그아웃)</li>
+            <li>위치 권한 철회 (기기 설정에서 변경)</li>
+            <li>광고 개인 맞춤 설정 변경 (기기 설정 > Google > 광고)</li>
+            <li>개인정보 삭제 요청 (아래 연락처로 문의)</li>
+        </ul>
+
+        <h2>6. 아동의 개인정보 보호</h2>
+        <p>앱은 만 14세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다. 만 14세 미만 아동이 개인정보를 제공한 사실을 알게 된 경우, 해당 정보를 즉시 삭제합니다.</p>
+
+        <h2>7. 랜덤 아이템 (가챠) 정보</h2>
+        <p>앱 내 몬스터 소환 시 등급이 무작위로 결정됩니다. 등급별 출현 확률은 다음과 같습니다.</p>
+        <table>
+            <tr>
+                <th>등급</th>
+                <th>확률</th>
+            </tr>
+            <tr><td>N (노멀)</td><td>55%</td></tr>
+            <tr><td>R (레어)</td><td>25%</td></tr>
+            <tr><td>S (슈퍼)</td><td>14%</td></tr>
+            <tr><td>SR (슈퍼레어)</td><td>5%</td></tr>
+            <tr><td>SSR (스페셜슈퍼레어)</td><td>1%</td></tr>
+        </table>
+        <p>소환에는 게임 내 재화(골드)만 사용되며, 현금 결제는 없습니다.</p>
+
+        <h2>8. 개인정보 보호책임자</h2>
+        <ul>
+            <li>앱 이름: Unknowns (미관측)</li>
+            <li>개발자: iops-leo</li>
+            <li>이메일: <a href="mailto:iops.leo@gmail.com">iops.leo@gmail.com</a></li>
+        </ul>
+        <p>개인정보 관련 문의사항은 위 이메일로 연락해 주시기 바랍니다.</p>
+
+        <h2>9. 개인정보처리방침 변경</h2>
+        <p>본 방침은 관련 법령 및 서비스 변경에 따라 수정될 수 있으며, 변경 시 앱 내 공지를 통해 안내합니다.</p>
+
+        <p class="updated">최종 수정일: 2026년 2월 17일</p>
+    </div>
+</body>
+</html>
